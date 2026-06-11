@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thalari Charan Abishek | Cloud & DevOps Engineer</title>
+  <meta name="description" content="Portfolio of Thalari Charan Abishek — Cloud & DevOps Engineer specializing in Azure, Terraform, Docker, Kubernetes, and CI/CD automation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== Boot bar (top progress) ===== -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ===== Navigation ===== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="logo">
+        <span class="logo-bracket">[</span>charan<span class="logo-dot">@</span>devops<span class="logo-bracket">]</span><span class="logo-cursor">_</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" class="nav-link"><span class="nav-num">01</span>about</a>
+        <a href="#skills" class="nav-link"><span class="nav-num">02</span>stack</a>
+        <a href="#experience" class="nav-link"><span class="nav-num">03</span>experience</a>
+        <a href="#projects" class="nav-link"><span class="nav-num">04</span>projects</a>
+        <a href="#certifications" class="nav-link"><span class="nav-num">05</span>certs</a>
+        <a href="#education" class="nav-link"><span class="nav-num">06</span>education</a>
+        <a href="#contact" class="nav-link nav-cta"><span class="nav-num">07</span>contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="grid-overlay"></div>
+        <div class="glow glow-cyan"></div>
+        <div class="glow glow-purple"></div>
+      </div>
+
+      <div class="hero-inner container">
+        <div class="hero-text">
+          <p class="eyebrow"><span class="status-dot"></span> available for opportunities</p>
+          <h1 class="hero-name">Thalari Charan<br/><span class="gradient-text">Abishek</span></h1>
+          <h2 class="hero-role">
+            <span id="typedRole"></span><span class="type-cursor">|</span>
+          </h2>
+          <p class="hero-summary">
+            Cloud &amp; DevOps Engineer focused on building automated, scalable infrastructure on
+            <strong> Microsoft Azure</strong>. I design Infrastructure-as-Code with
+            <strong> Terraform</strong>, containerize and orchestrate applications using
+            <strong> Docker</strong> and <strong> Kubernetes (AKS)</strong>, and ship them through
+            CI/CD pipelines — turning manual deployments into reliable, repeatable, one-command releases.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">
+              <span>Contact Me</span>
+            </a>
+            <a href="assets/Thalari_Charan_Abishek_Resume.pdf" download class="btn btn-outline">
+              <span>Download Resume</span>
+              <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            </a>
+          </div>
+          <div class="hero-socials">
+            <a href="mailto:abishekabi898@gmail.com" class="social-icon" aria-label="Email" title="Email">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </a>
+            <a href="tel:+919553653631" class="social-icon" aria-label="Phone" title="Phone">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="LinkedIn" title="LinkedIn (add your link)">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="GitHub" title="GitHub (add your link)">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="terminal-window">
+            <div class="terminal-header">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+              <span class="terminal-title">terraform — plan.tf</span>
+            </div>
+            <div class="terminal-body" id="terminalBody">
+              <pre><code><span class="t-prompt">$</span> terraform apply
+
+<span class="t-comment"># thalari_charan_abishek/profile.tf</span>
+<span class="t-key">resource</span> <span class="t-string">"engineer"</span> <span class="t-string">"charan"</span> {
+  <span class="t-attr">name</span>     = <span class="t-string">"Thalari Charan Abishek"</span>
+  <span class="t-attr">role</span>     = <span class="t-string">"DevOps / Cloud Engineer"</span>
+  <span class="t-attr">location</span> = <span class="t-string">"Khammam, Telangana, IN"</span>
+
+  <span class="t-attr">stack</span> = [
+    <span class="t-string">"Azure"</span>, <span class="t-string">"Terraform"</span>, <span class="t-string">"Docker"</span>,
+    <span class="t-string">"Kubernetes"</span>, <span class="t-string">"Git"</span>, <span class="t-string">"CI/CD"</span>
+  ]
+
+  <span class="t-attr">status</span>   = <span class="t-string">"open_to_work"</span>
+}
+
+<span class="t-success">Plan: 1 to add, 0 to change, 0 to destroy.</span>
+<span class="t-success">Apply complete! Resources: 1 added.</span></code></pre>
+            </div>
+          </div>
+
+          <div class="floating-stats">
+            <div class="stat-chip">
+              <span class="stat-num" data-target="2">0</span>
+              <span class="stat-label">Cloud Projects</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-num" data-target="8">0</span>
+              <span class="stat-label">Core Tools</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-num" data-target="100" data-suffix="%">0</span>
+              <span class="stat-label">IaC Driven</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+        <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+      </a>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="section-eyebrow">01 — about</p>
+        <h2 class="section-title">Building infrastructure that <span class="gradient-text">deploys itself</span></h2>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I'm a Cloud &amp; DevOps Engineer from Khammam, Telangana, with a B.Tech in Computer Science
+              and Engineering and a hands-on foundation in Microsoft Azure, Linux, and modern automation
+              tooling. My focus is simple: take infrastructure that's normally clicked together by hand and
+              turn it into version-controlled, repeatable code.
+            </p>
+            <p>
+              I started in web development — building responsive UIs with HTML, CSS, and JavaScript during
+              a frontend internship — before moving into infrastructure, where I now provision Azure
+              resources with Terraform, containerize full-stack applications with Docker, and orchestrate
+              them on Kubernetes (AKS). I'm comfortable across the stack, from configuring Nginx and managing
+              storage accounts to wiring up GitHub-based CI/CD and setting up basic monitoring with
+              Prometheus and Grafana.
+            </p>
+            <p>
+              I'm looking to bring this end-to-end mindset — frontend awareness, application logic, and
+              cloud infrastructure — to a DevOps, Platform Engineering, or Site Reliability role where I can
+              keep automating, keep learning, and help ship software faster and more reliably.
+            </p>
+          </div>
+
+          <div class="about-highlights reveal">
+            <div class="highlight-card">
+              <div class="highlight-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <h3>Phone</h3>
+              <p>+91 95536 53631</p>
+            </div>
+            <div class="highlight-card">
+              <div class="highlight-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <h3>Email</h3>
+              <p>abishekabi898@gmail.com</p>
+            </div>
+            <div class="highlight-card">
+              <div class="highlight-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <h3>Location</h3>
+              <p>Khammam, Telangana, India</p>
+            </div>
+            <div class="highlight-card">
+              <div class="highlight-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              </div>
+              <h3>Focus</h3>
+              <p>Azure · IaC · Kubernetes</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <p class="section-eyebrow">02 — stack</p>
+        <h2 class="section-title">Tools I provision, deploy &amp; <span class="gradient-text">monitor with</span></h2>
+        <p class="section-subtitle">Every category below reflects tools I've directly used across internships and projects — from cloud infrastructure to monitoring dashboards.</p>
+
+        <div class="skills-grid">
+
+          <div class="skill-category reveal">
+            <div class="skill-category-header">
+              <span class="skill-icon">☁️</span>
+              <h3>Cloud Platform</h3>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-bar">
+                <div class="skill-bar-top"><span>Microsoft Azure</span><span class="skill-pct">90%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-width="90"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category reveal">
+            <div class="skill-category-header">
+              <span class="skill-icon">🛠️</span>
+              <h3>DevOps Tools</h3>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-bar">
+                <div class="skill-bar-top"><span>Git</span><span class="skill-pct">85%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-width="85"></div></div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-top"><span>Docker &amp; Docker Networking</span><span class="skill-pct">85%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-width="85"></div></div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-top"><span>Kubernetes (AKS)</span><span class="skill-pct">75%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-width="75"></div></div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-top"><span>Azure DevOps Pipelines</span><span class="skill-pct">70%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-width="70"></div></div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-top"><span>GitHub Actions</span><span class="skill-pct">60%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-width="60"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category reveal">
+            <div class="skill-category-header">
+              <span class="skill-icon">📦</span>
+              <h3>Infrastructure as Code</h3>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-bar">
+                <div class="skill-bar-top"><span>Terraform</span><span class="skill-pct">85%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-width="85"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category reveal">
+            <div class="skill-category-header">
+              <span class="skill-icon">📊</span>
+              <h3>Monitoring</h3>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-bar">
+                <div class="skill-bar-top"><span>Prometheus</span><span class="skill-pct">55%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-width="55"></div></div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-top"><span>Grafana</span><span class="skill-pct">55%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-width="55"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category reveal">
+            <div class="skill-category-header">
+              <span class="skill-icon">🐧</span>
+              <h3>Operating Systems</h3>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-bar">
+                <div class="skill-bar-top"><span>Linux</span><span class="skill-pct">80%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-width="80"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category reveal">
+            <div class="skill-category-header">
+              <span class="skill-icon">💻</span>
+              <h3>Web &amp; App Layer</h3>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-bar">
+                <div class="skill-bar-top"><span>HTML / CSS / JavaScript</span><span class="skill-pct">80%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-width="80"></div></div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-top"><span>Python (Flask, REST APIs)</span><span class="skill-pct">65%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-width="65"></div></div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-top"><span>MySQL</span><span class="skill-pct">60%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-width="60"></div></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <p class="section-eyebrow">03 — experience</p>
+        <h2 class="section-title">Where I've <span class="gradient-text">shipped work</span></h2>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3>Web Development Intern</h3>
+                <span class="timeline-date">Jun 2024 – Aug 2024</span>
+              </div>
+              <p class="timeline-org">Internship · Frontend Engineering</p>
+              <ul class="timeline-list">
+                <li>Built a responsive e-commerce storefront UI from scratch using HTML, CSS, and JavaScript, focused on clean structure and cross-device usability.</li>
+                <li>Collaborated within a 4-person team to design reusable, user-friendly UI components following a consistent design system.</li>
+                <li>Optimized markup and assets to improve page load speed by <strong>20%</strong>, directly improving user experience metrics.</li>
+              </ul>
+              <div class="timeline-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">UI/UX</span>
+                <span class="tag">Team Collaboration</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <p class="section-eyebrow">04 — projects</p>
+        <h2 class="section-title">Infrastructure I've <span class="gradient-text">designed &amp; deployed</span></h2>
+        <p class="section-subtitle">End-to-end Cloud and DevOps builds — from raw Azure resources to fully running, containerized applications.</p>
+
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="cloud">Cloud</button>
+          <button class="filter-btn" data-filter="devops">DevOps</button>
+          <button class="filter-btn" data-filter="kubernetes">Kubernetes</button>
+        </div>
+
+        <div class="projects-grid">
+
+          <article class="project-card featured reveal" data-category="cloud devops">
+            <div class="project-card-glow"></div>
+            <div class="project-top">
+              <span class="project-badge">Featured · Cloud</span>
+              <div class="project-links">
+                <a href="#" class="project-icon-link" aria-label="GitHub repository (add link)" title="GitHub repo">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                </a>
+                <a href="#" class="project-icon-link" aria-label="Live demo (add link)" title="Live demo">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3>Automated Portfolio Deployment on Azure</h3>
+            <p>
+              End-to-end provisioning and deployment pipeline for a portfolio website on Microsoft Azure —
+              built with Terraform from the ground up, with zero manual console clicks.
+            </p>
+            <ul class="project-points">
+              <li>Provisioned full Azure infrastructure (Resource Group, VNet, Subnet, NSG, VM) entirely via Terraform.</li>
+              <li>Automated Nginx installation and configuration to serve the static site.</li>
+              <li>Configured Azure Storage Account and integrated assets/images with the application.</li>
+              <li>Connected GitHub for continuous code deployment to the VM.</li>
+              <li>Exposed and verified the live site via the VM's public IP.</li>
+            </ul>
+            <div class="project-tech">
+              <span class="tech-pill">Azure</span>
+              <span class="tech-pill">Terraform</span>
+              <span class="tech-pill">GitHub</span>
+              <span class="tech-pill">Nginx</span>
+            </div>
+          </article>
+
+          <article class="project-card featured reveal" data-category="kubernetes devops cloud">
+            <div class="project-card-glow purple"></div>
+            <div class="project-top">
+              <span class="project-badge badge-purple">Featured · Kubernetes</span>
+              <div class="project-links">
+                <a href="#" class="project-icon-link" aria-label="GitHub repository (add link)" title="GitHub repo">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                </a>
+                <a href="#" class="project-icon-link" aria-label="Live demo (add link)" title="Live demo">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3>Kubernetes-Based Ticket Booking Application</h3>
+            <p>
+              A real-time, 3-tier Bus Ticket Booking application — frontend, Flask API backend, and MySQL
+              database — containerized with Docker and orchestrated on Azure Kubernetes Service (AKS).
+            </p>
+            <ul class="project-points">
+              <li>Built the frontend with HTML, CSS, and JavaScript, communicating with a Python Flask backend via REST APIs.</li>
+              <li>Designed a MySQL schema to persist user accounts and booking records.</li>
+              <li>Containerized each tier with Docker and configured Docker networking for inter-service communication.</li>
+              <li>Deployed and orchestrated the full application on Kubernetes (AKS), with Nginx in front on Azure Cloud.</li>
+            </ul>
+            <div class="project-tech">
+              <span class="tech-pill">Docker</span>
+              <span class="tech-pill">Kubernetes</span>
+              <span class="tech-pill">Azure (AKS)</span>
+              <span class="tech-pill">Flask</span>
+              <span class="tech-pill">REST APIs</span>
+              <span class="tech-pill">MySQL</span>
+              <span class="tech-pill">Nginx</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Certifications ===== -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <p class="section-eyebrow">05 — certifications</p>
+        <h2 class="section-title">Credentials &amp; <span class="gradient-text">learning path</span></h2>
+        <p class="section-subtitle">Add your certification details here as you complete them — placeholders below show how each will display.</p>
+
+        <div class="cert-grid">
+          <div class="cert-card reveal">
+            <div class="cert-badge">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+            <h3>Certification Title</h3>
+            <p class="cert-org">Issuing Organization</p>
+            <span class="cert-status">Add credential details</span>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-badge">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+            <h3>Certification Title</h3>
+            <p class="cert-org">Issuing Organization</p>
+            <span class="cert-status">Add credential details</span>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-badge">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+            <h3>Certification Title</h3>
+            <p class="cert-org">Issuing Organization</p>
+            <span class="cert-status">Add credential details</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Education ===== -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <p class="section-eyebrow">06 — education</p>
+        <h2 class="section-title">Academic <span class="gradient-text">background</span></h2>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3>B.Tech, Computer Science &amp; Engineering</h3>
+                <span class="timeline-date">2022 – 2025</span>
+              </div>
+              <p class="timeline-org">Sri Chaitanya Institute of Science &amp; Tech</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3>Diploma, Mechanical Engineering</h3>
+                <span class="timeline-date">2018 – 2021</span>
+              </div>
+              <p class="timeline-org">Swarna Bharathi Institute of Science and Technology</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3>SSC</h3>
+                <span class="timeline-date">2017 – 2018</span>
+              </div>
+              <p class="timeline-org">St. Joseph's High School</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <p class="section-eyebrow">07 — contact</p>
+        <h2 class="section-title">Let's <span class="gradient-text">build something</span> together</h2>
+        <p class="section-subtitle">Have a role, project, or question in mind? Send a message — I usually reply within a day.</p>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <a href="mailto:abishekabi898@gmail.com" class="contact-row">
+              <span class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </span>
+              <span>
+                <strong>Email</strong>
+                <small>abishekabi898@gmail.com</small>
+              </span>
+            </a>
+            <a href="tel:+919553653631" class="contact-row">
+              <span class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <span>
+                <strong>Phone</strong>
+                <small>+91 95536 53631</small>
+              </span>
+            </a>
+            <a href="#" class="contact-row">
+              <span class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </span>
+              <span>
+                <strong>LinkedIn</strong>
+                <small>Add your profile link</small>
+              </span>
+            </a>
+            <a href="#" class="contact-row">
+              <span class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              </span>
+              <span>
+                <strong>GitHub</strong>
+                <small>Add your profile link</small>
+              </span>
+            </a>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm">
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about the role or project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">
+              <span>Send Message</span>
+            </button>
+            <p class="form-status" id="formStatus" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#hero" class="logo">
+        <span class="logo-bracket">[</span>charan<span class="logo-dot">@</span>devops<span class="logo-bracket">]</span><span class="logo-cursor">_</span>
+      </a>
+      <p class="footer-text">Designed &amp; built by Thalari Charan Abishek · Deployed with care, version-controlled by habit.</p>
+      <p class="footer-copy">&copy; <span id="year"></span> Thalari Charan Abishek. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
